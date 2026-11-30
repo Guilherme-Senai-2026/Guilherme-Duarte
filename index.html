@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Guilherme Duarte, desenvolvedor em formação com foco em C# e .NET, estudante do SENAI Goiás.">
+  <meta name="theme-color" content="#0c1c33">
+  <title>Guilherme Duarte | Portfólio</title>
+  <style>
+    :root { --navy:#0c1c33; --navy2:#172d4a; --gold:#c5a365; --cream:#f7f5ef; --ink:#eaf0fa; --muted:#b7c2d2; --line:rgba(207,218,233,.17); --card:#14253f; }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--navy);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    a{color:inherit} a:focus-visible{outline:2px solid var(--gold);outline-offset:5px} .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    .top{position:sticky;top:0;z-index:5;background:rgba(12,28,51,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .top-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px} .brand{font-weight:750;letter-spacing:.03em;text-decoration:none}.brand em{font-style:normal;color:var(--gold)}
+    nav{display:flex;gap:26px;flex-wrap:wrap} nav a{text-decoration:none;color:#d4dfed;font-size:.9rem} nav a:hover{color:var(--gold)}
+    .hero{padding:60px 0 55px;background:radial-gradient(ellipse at 75% 25%,#203757 0,transparent 62%)}
+    .banner{display:block;width:100%;height:auto;max-height:355px;object-fit:contain;box-shadow:0 20px 58px rgba(0,0,0,.2);border-radius:14px}
+    .intro{margin:34px auto 0;max-width:780px;text-align:center} .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.22em;font-size:.76rem;text-transform:uppercase}
+    h1,h2,h3,p{margin-top:0} h1{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.7rem);line-height:1.15;margin:.7rem 0 1rem} h2{font-family:Georgia,serif;font-size:clamp(1.75rem,3vw,2.5rem);margin-bottom:16px} h3{font-size:1.17rem;margin-bottom:10px}
+    .lead{color:#d7e1ee;font-size:1.13rem;max-width:720px;margin:0 auto 25px} .pillrow{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}.pill{padding:6px 14px;border:1px solid rgba(197,163,101,.55);border-radius:50px;font-size:.85rem;color:#f5dfb9}
+    .section{padding:66px 0;border-top:1px solid var(--line)} .section-head{max-width:680px;margin-bottom:26px}.section-head p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:linear-gradient(155deg,#1b3150,#13253d);padding:26px;border-radius:16px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+    .card p{color:var(--muted);margin-bottom:0} .card .label{color:var(--gold);text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:750;margin-bottom:12px}.feature{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}.feature .card{padding:32px}
+    .game-mark{display:grid;place-items:center;min-height:260px;border:1px solid rgba(197,163,101,.35);border-radius:16px;background:radial-gradient(circle at center,#304961,#132238 70%);text-align:center}.game-mark strong{font-family:Georgia,serif;font-size:clamp(3rem,6vw,5.3rem);line-height:1;letter-spacing:.08em;color:#e8d0a5}.game-mark span{display:block;margin-top:14px;font-size:.8rem;letter-spacing:.25em;color:#c5a365;text-transform:uppercase}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:.78rem;border:1px solid var(--line);padding:5px 11px;border-radius:7px;color:#dbe3ef}
+    .study{margin:0;padding-left:20px}.study li{margin:12px 0;padding-left:5px}.study small{display:block;color:var(--muted)}
+    .footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.87rem}.footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.footer a{color:#f1d5a0;text-decoration:none}
+    @media(max-width:740px){.top-inner{align-items:flex-start;flex-direction:column;padding:15px 0;gap:9px}nav{gap:14px}.hero{padding-top:32px}.section{padding:44px 0}.feature,.grid{grid-template-columns:1fr}.game-mark{min-height:195px}.card,.feature .card{padding:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="wrap top-inner"><a class="brand" href="#inicio">Guilherme <em>Duarte</em></a><nav aria-label="Menu principal"><a href="#sobre">Sobre mim</a><a href="#projetos">Projetos</a><a href="#habilidades">Habilidades</a><a href="#formacao">Formação</a><a href="#competencias">Competências</a></nav></div></header>
+  <main id="inicio">
+    <section class="hero"><div class="wrap">
+      <img class="banner" src="assets/GuilhermeDuarte.png" alt="Banner Guilherme Duarte — Desenvolvedor em formação, C# e .NET" width="2048" height="768">
+      <div class="intro"><p class="eyebrow">Portfólio pessoal</p><h1>Olá, eu sou Guilherme Duarte.</h1><p class="lead">Estudante do SENAI Goiás, desenvolvedor em formação com interesse em <strong>C#</strong>, <strong>.NET</strong> e desenvolvimento de jogos. Quero trabalhar com desenvolvimento de jogos e ampliar minhas habilidades por meio de projetos práticos.</p><div class="pillrow"><span class="pill">C#</span><span class="pill">.NET</span><span class="pill">Jogos digitais</span><span class="pill">Aprendizado contínuo</span></div></div>
+    </div></section>
+    <section class="section" id="sobre"><div class="wrap"><div class="section-head"><p class="eyebrow">01 / Apresentação</p><h2>Sobre mim</h2></div><div class="card"><p>Quero trabalhar com desenvolvimento de jogos e aprimorar meus conhecimentos em C# e .NET. Também estudo eletrotécnica e administração, duas áreas que complementam meu interesse por automação e pela organização de projetos.</p></div></div></section>
+    <section class="section" id="projetos"><div class="wrap"><div class="section-head"><p class="eyebrow">02 / Portfólio</p><h2>Projeto em destaque</h2><p>Uma experiência prática desenvolvida durante minha formação.</p></div><div class="feature"><article class="card"><p class="label">Jogo concluído · Projeto acadêmico</p><h3>Área 51</h3><p>Jogo de exploração e sobrevivência desenvolvido durante o curso Técnico em Programação de Jogos Digitais. O desafio é sair vivo de uma caverna. Enquanto explora o ambiente, o jogador precisa cumprir objetivos, derrotar os inimigos que encontra e descobrir a rota de fuga para concluir o jogo.</p><div class="tags"><span class="tag">Exploração</span><span class="tag">Sobrevivência</span><span class="tag">Desenvolvimento de jogos</span></div></article><div class="game-mark" aria-label="Arte tipográfica do projeto Área 51"><div><strong>ÁREA 51</strong><span>Explorar · Sobreviver · Escapar</span></div></div></div></div></section>
+    <section class="section" id="habilidades"><div class="wrap"><div class="section-head"><p class="eyebrow">03 / Desenvolvimento</p><h2>Habilidades e conhecimentos</h2></div><div class="grid"><article class="card"><p class="label">Prática</p><h3>Criação de projetos</h3><p>Levo uma ideia de jogo até uma versão jogável, como fiz no Área 51.</p></article><article class="card"><p class="label">Ferramentas</p><h3>VS Code, Git e GitHub</h3><p>Já edito arquivos no VS Code e consulto pelo PowerShell a conexão com o repositório remoto. Estou aprendendo Markdown, comparação de alterações, versionamento com Git e compartilhamento pelo GitHub.</p></article><article class="card"><p class="label">Em desenvolvimento</p><h3>C# e .NET</h3><p>Estou aprimorando meus conhecimentos em C# e .NET, com interesse em desenvolvimento de jogos e aplicações.</p></article></div></div></section>
+    <section class="section" id="formacao"><div class="wrap"><div class="section-head"><p class="eyebrow">04 / Educação</p><h2>Formação</h2></div><div class="card"><ul class="study"><li><strong>Técnico em Programação de Jogos Digitais</strong><small>Cursando · SENAI Goiás</small></li><li><strong>Eletrotécnica</strong><small>Cursando</small></li><li><strong>Assistente Administrativo</strong><small>Cursando</small></li></ul></div></div></section>
+    <section class="section" id="competencias"><div class="wrap"><div class="section-head"><p class="eyebrow">05 / Perfil profissional</p><h2>Competências pessoais</h2><p>Como organizo meu aprendizado e apresento meus projetos.</p></div><div class="grid"><article class="card"><p class="label">Organização</p><h3>Planejamento por etapas</h3><p>Divido o trabalho em etapas e confiro o resultado de cada uma antes de avançar.</p></article><article class="card"><p class="label">Melhoria contínua</p><h3>Abertura a sugestões</h3><p>Peço uma segunda opinião e reviso o que escrevo para facilitar a leitura.</p></article><article class="card"><p class="label">Comunicação</p><h3>Apresentação de projetos</h3><p>Escrevo apresentações curtas para explicar o que estou estudando e dar contexto a quem visita meus projetos.</p></article></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© <span id="ano">2026</span> Guilherme Duarte</span><a href="#inicio">Voltar ao início ↑</a></div></footer>
+  <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+</body>
+</html>
